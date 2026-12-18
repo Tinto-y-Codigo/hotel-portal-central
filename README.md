@@ -2,7 +2,7 @@
 
 Propuesta de rediseño web para **Hotel Portal Central** — Itagüí, Antioquia. Sitio estático (HTML + CSS + JS, sin build, sin npm).
 
-**Ver en vivo:** https://bayronlondonoc.github.io/hotel-portal-central/
+**Ver en vivo:** https://tinto-y-codigo.github.io/hotel-portal-central/
 
 Estado: completo · motor de reservas por conectar.
 
